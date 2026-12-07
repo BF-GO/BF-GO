@@ -15,87 +15,87 @@ Most often I work with React / Next.js, Node.js, Docker, Kubernetes, and Raspber
 ### 💻 Tech Stack
 
 **Frontend:**<br>
-<img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=white" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/Vite-111827?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-<img src="https://img.shields.io/badge/Webpack-111827?style=flat-square&logo=webpack&logoColor=white" alt="Webpack" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-111827?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/shadcn%2Fui-111827?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
-<img src="https://img.shields.io/badge/TanStack-111827?style=flat-square&logo=tanstack&logoColor=white" alt="TanStack" />
-<img src="https://img.shields.io/badge/React_Hook_Form-111827?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form" />
-<img src="https://img.shields.io/badge/Zod-111827?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
-<img src="https://img.shields.io/badge/Three.js-111827?style=flat-square&logo=three.js&logoColor=white" alt="Three.js" />
+<img src="./assets/badges/typescript.svg" alt="TypeScript" />
+<img src="./assets/badges/javascript.svg" alt="JavaScript" />
+<img src="./assets/badges/react.svg" alt="React" />
+<img src="./assets/badges/next-js.svg" alt="Next.js" />
+<img src="./assets/badges/vite.svg" alt="Vite" />
+<img src="./assets/badges/webpack.svg" alt="Webpack" />
+<img src="./assets/badges/tailwind-css.svg" alt="Tailwind CSS" />
+<img src="./assets/badges/shadcn-ui.svg" alt="shadcn/ui" />
+<img src="./assets/badges/tanstack.svg" alt="TanStack" />
+<img src="./assets/badges/react-hook-form.svg" alt="React Hook Form" />
+<img src="./assets/badges/zod.svg" alt="Zod" />
+<img src="./assets/badges/three-js.svg" alt="Three.js" />
 
 **Backend & Database:**<br>
-<img src="https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/NestJS-111827?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
-<img src="https://img.shields.io/badge/Fastify-111827?style=flat-square&logo=fastify&logoColor=white" alt="Fastify" />
-<img src="https://img.shields.io/badge/tRPC-111827?style=flat-square&logo=trpc&logoColor=white" alt="tRPC" />
-<img src="https://img.shields.io/badge/Prisma-111827?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
-<img src="https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/MariaDB-111827?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB" />
-<img src="https://img.shields.io/badge/MySQL-111827?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-<img src="https://img.shields.io/badge/Redis-111827?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-<img src="https://img.shields.io/badge/Socket.IO-111827?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+<img src="./assets/badges/node-js.svg" alt="Node.js" />
+<img src="./assets/badges/nestjs.svg" alt="NestJS" />
+<img src="./assets/badges/fastify.svg" alt="Fastify" />
+<img src="./assets/badges/trpc.svg" alt="tRPC" />
+<img src="./assets/badges/prisma.svg" alt="Prisma" />
+<img src="./assets/badges/postgresql.svg" alt="PostgreSQL" />
+<img src="./assets/badges/mariadb.svg" alt="MariaDB" />
+<img src="./assets/badges/mysql.svg" alt="MySQL" />
+<img src="./assets/badges/redis.svg" alt="Redis" />
+<img src="./assets/badges/socket-io.svg" alt="Socket.IO" />
 
 **DevOps & Cloud:**<br>
-<img src="https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
-<img src="https://img.shields.io/badge/Bash-111827?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-<img src="https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Docker_Compose-111827?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose" />
-<img src="https://img.shields.io/badge/Kubernetes-111827?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-<img src="https://img.shields.io/badge/GitHub_Actions-111827?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/Harbor-111827?style=flat-square&logo=harbor&logoColor=white" alt="Harbor" />
-<img src="https://img.shields.io/badge/Nginx-111827?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
-<img src="https://img.shields.io/badge/Cloudflare-111827?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-<img src="https://img.shields.io/badge/Hetzner-111827?style=flat-square&logo=hetzner&logoColor=white" alt="Hetzner" />
-<img src="https://img.shields.io/badge/Oracle_Cloud-111827?style=flat-square" alt="Oracle Cloud" />
+<img src="./assets/badges/linux.svg" alt="Linux" />
+<img src="./assets/badges/bash.svg" alt="Bash" />
+<img src="./assets/badges/docker.svg" alt="Docker" />
+<img src="./assets/badges/docker-compose.svg" alt="Docker Compose" />
+<img src="./assets/badges/kubernetes.svg" alt="Kubernetes" />
+<img src="./assets/badges/github-actions.svg" alt="GitHub Actions" />
+<img src="./assets/badges/harbor.svg" alt="Harbor" />
+<img src="./assets/badges/nginx.svg" alt="Nginx" />
+<img src="./assets/badges/cloudflare.svg" alt="Cloudflare" />
+<img src="./assets/badges/hetzner.svg" alt="Hetzner" />
+<img src="./assets/badges/oracle-cloud.svg" alt="Oracle Cloud" />
 
 **Tools & Testing:**<br>
-<img src="https://img.shields.io/badge/Playwright-111827?style=flat-square" alt="Playwright" />
-<img src="https://img.shields.io/badge/Puppeteer-111827?style=flat-square&logo=puppeteer&logoColor=white" alt="Puppeteer" />
-<img src="https://img.shields.io/badge/Wireshark-111827?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
-<img src="https://img.shields.io/badge/Ollama-111827?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-<img src="https://img.shields.io/badge/pnpm-111827?style=flat-square&logo=pnpm&logoColor=white" alt="pnpm" />
+<img src="./assets/badges/playwright.svg" alt="Playwright" />
+<img src="./assets/badges/puppeteer.svg" alt="Puppeteer" />
+<img src="./assets/badges/wireshark.svg" alt="Wireshark" />
+<img src="./assets/badges/ollama.svg" alt="Ollama" />
+<img src="./assets/badges/pnpm.svg" alt="pnpm" />
 
 ### 🔒 Platform & Security
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Keycloak-111827?style=flat-square&logo=keycloak&logoColor=white" alt="Keycloak" />
-  <img src="https://img.shields.io/badge/OpenID-111827?style=flat-square&logo=openid&logoColor=white" alt="OpenID" />
-  <img src="https://img.shields.io/badge/JSON_Web_Tokens-111827?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JSON Web Tokens" />
-  <img src="https://img.shields.io/badge/OIDC%20%2F%20OAuth2-111827?style=flat-square" alt="OIDC/OAuth2" />
-  <img src="https://img.shields.io/badge/RBAC-111827?style=flat-square" alt="RBAC" />
-  <img src="https://img.shields.io/badge/CORS%20%26%20Helmet-111827?style=flat-square" alt="CORS & Helmet" />
-  <img src="https://img.shields.io/badge/Reverse_Proxy-111827?style=flat-square" alt="Reverse Proxy" />
+  <img src="./assets/badges/keycloak.svg" alt="Keycloak" />
+  <img src="./assets/badges/openid.svg" alt="OpenID" />
+  <img src="./assets/badges/json-web-tokens.svg" alt="JSON Web Tokens" />
+  <img src="./assets/badges/oidc-oauth2.svg" alt="OIDC/OAuth2" />
+  <img src="./assets/badges/rbac.svg" alt="RBAC" />
+  <img src="./assets/badges/cors-helmet.svg" alt="CORS & Helmet" />
+  <img src="./assets/badges/reverse-proxy.svg" alt="Reverse Proxy" />
 </p>
 
 ### ⚙️ Hardware, Electronics & 3D Printing
 
 **Microcontrollers:**<br>
-<img src="https://img.shields.io/badge/Raspberry_Pi-111827?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
-<img src="https://img.shields.io/badge/ESP32-111827?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
+<img src="./assets/badges/raspberry-pi.svg" alt="Raspberry Pi" />
+<img src="./assets/badges/esp32.svg" alt="ESP32" />
 
 **3D Printing:**<br>
-<img src="https://img.shields.io/badge/OrcaSlicer-111827?style=flat-square" alt="OrcaSlicer" />
-<img src="https://img.shields.io/badge/UltiMaker_Cura-111827?style=flat-square" alt="UltiMaker Cura" />
-<img src="https://img.shields.io/badge/Klipper-111827?style=flat-square" alt="Klipper" />
-<img src="https://img.shields.io/badge/Marlin-111827?style=flat-square" alt="Marlin" />
-<img src="https://img.shields.io/badge/3D_Printer_Assembly-111827?style=flat-square" alt="3D Printer Assembly" />
-<img src="https://img.shields.io/badge/Slicer_Profile_Tuning-111827?style=flat-square" alt="Slicer Profile Tuning" />
-<img src="https://img.shields.io/badge/Printer_Troubleshooting-111827?style=flat-square" alt="Printer Troubleshooting" />
+<img src="./assets/badges/orcaslicer.svg" alt="OrcaSlicer" />
+<img src="./assets/badges/ultimaker-cura.svg" alt="UltiMaker Cura" />
+<img src="./assets/badges/klipper.svg" alt="Klipper" />
+<img src="./assets/badges/marlin.svg" alt="Marlin" />
+<img src="./assets/badges/3d-printer-assembly.svg" alt="3D Printer Assembly" />
+<img src="./assets/badges/slicer-profile-tuning.svg" alt="Slicer Profile Tuning" />
+<img src="./assets/badges/printer-troubleshooting.svg" alt="Printer Troubleshooting" />
 
 **Embedded & Modding:**<br>
-<img src="https://img.shields.io/badge/Firmware_Flashing-111827?style=flat-square" alt="Firmware Flashing" />
-<img src="https://img.shields.io/badge/EEPROM%2FROM_Dumping-111827?style=flat-square" alt="EEPROM/ROM Dumping" />
-<img src="https://img.shields.io/badge/UART%2FSPI%2FI2C-111827?style=flat-square" alt="UART/SPI/I2C" />
-<img src="https://img.shields.io/badge/Automotive_Electronics-111827?style=flat-square" alt="Automotive Electronics" />
-<img src="https://img.shields.io/badge/Hardware_Modding-111827?style=flat-square" alt="Hardware Modding" />
-<img src="https://img.shields.io/badge/Firmware_Tuning-111827?style=flat-square" alt="Firmware Tuning" />
-<img src="https://img.shields.io/badge/Embedded_Diagnostics-111827?style=flat-square" alt="Embedded Diagnostics" />
-<img src="https://img.shields.io/badge/Hardware_Troubleshooting-111827?style=flat-square" alt="Hardware Troubleshooting" />
+<img src="./assets/badges/firmware-flashing.svg" alt="Firmware Flashing" />
+<img src="./assets/badges/eeprom-rom-dumping.svg" alt="EEPROM/ROM Dumping" />
+<img src="./assets/badges/uart-spi-i2c.svg" alt="UART/SPI/I2C" />
+<img src="./assets/badges/automotive-electronics.svg" alt="Automotive Electronics" />
+<img src="./assets/badges/hardware-modding.svg" alt="Hardware Modding" />
+<img src="./assets/badges/firmware-tuning.svg" alt="Firmware Tuning" />
+<img src="./assets/badges/embedded-diagnostics.svg" alt="Embedded Diagnostics" />
+<img src="./assets/badges/hardware-troubleshooting.svg" alt="Hardware Troubleshooting" />
 
 ---
 
