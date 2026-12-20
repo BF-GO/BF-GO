@@ -1,101 +1,73 @@
 # Hi 👋, I'm Mikke
 
-**Full-Stack Developer focused on modern web apps, DevOps, and hardware projects**
+**Full-Stack Developer · DevOps · Embedded Systems**
 
-I build full-stack applications, self-hosted infrastructure, and embedded maker projects.  
-Most often I work with React / Next.js, Node.js, Docker, Kubernetes, and Raspberry Pi / ESP32.
+<a href="https://github.com/BF-GO"><img src="./assets/badges/github.svg" alt="GitHub" /></a> <a href="https://www.linkedin.com/in/bf-go/"><img src="./assets/badges/linkedin.svg" alt="LinkedIn" /></a>
 
-<p align="left">
-  <a href="https://github.com/BF-GO" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="BF-GO" height="30" width="40" /></a>
-  <a href="https://discord.gg/3MzErfK" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="3MzErfK" height="30" width="40" /></a>
-</p>
+### 💻 Core stack
 
----
-
-### 💻 Tech Stack
-
-**Frontend:**<br>
+**Backend & data**<br>
 <img src="./assets/badges/typescript.svg" alt="TypeScript" />
-<img src="./assets/badges/javascript.svg" alt="JavaScript" />
-<img src="./assets/badges/react.svg" alt="React" />
-<img src="./assets/badges/next-js.svg" alt="Next.js" />
-<img src="./assets/badges/vite.svg" alt="Vite" />
-<img src="./assets/badges/webpack.svg" alt="Webpack" />
-<img src="./assets/badges/tailwind-css.svg" alt="Tailwind CSS" />
-<img src="./assets/badges/shadcn-ui.svg" alt="shadcn/ui" />
-<img src="./assets/badges/tanstack.svg" alt="TanStack" />
-<img src="./assets/badges/react-hook-form.svg" alt="React Hook Form" />
-<img src="./assets/badges/zod.svg" alt="Zod" />
-<img src="./assets/badges/three-js.svg" alt="Three.js" />
-
-**Backend & Database:**<br>
 <img src="./assets/badges/node-js.svg" alt="Node.js" />
+<img src="./assets/badges/postgresql.svg" alt="PostgreSQL" />
+<img src="./assets/badges/openapi.svg" alt="OpenAPI" />
 <img src="./assets/badges/nestjs.svg" alt="NestJS" />
 <img src="./assets/badges/fastify.svg" alt="Fastify" />
-<img src="./assets/badges/trpc.svg" alt="tRPC" />
 <img src="./assets/badges/prisma.svg" alt="Prisma" />
-<img src="./assets/badges/postgresql.svg" alt="PostgreSQL" />
-<img src="./assets/badges/mariadb.svg" alt="MariaDB" />
-<img src="./assets/badges/mysql.svg" alt="MySQL" />
 <img src="./assets/badges/redis.svg" alt="Redis" />
-<img src="./assets/badges/socket-io.svg" alt="Socket.IO" />
+<img src="./assets/badges/bullmq.svg" alt="BullMQ" />
 
-**DevOps & Cloud:**<br>
-<img src="./assets/badges/linux.svg" alt="Linux" />
-<img src="./assets/badges/bash.svg" alt="Bash" />
-<img src="./assets/badges/docker.svg" alt="Docker" />
-<img src="./assets/badges/docker-compose.svg" alt="Docker Compose" />
-<img src="./assets/badges/kubernetes.svg" alt="Kubernetes" />
-<img src="./assets/badges/github-actions.svg" alt="GitHub Actions" />
-<img src="./assets/badges/harbor.svg" alt="Harbor" />
-<img src="./assets/badges/nginx.svg" alt="Nginx" />
-<img src="./assets/badges/cloudflare.svg" alt="Cloudflare" />
-<img src="./assets/badges/hetzner.svg" alt="Hetzner" />
-<img src="./assets/badges/oracle-cloud.svg" alt="Oracle Cloud" />
+**Real-time systems & security**<br>
+<img src="./assets/badges/websockets.svg" alt="WebSockets" />
+<img src="./assets/badges/webrtc.svg" alt="WebRTC" />
+<img src="./assets/badges/mediasoup.svg" alt="mediasoup" />
+<img src="./assets/badges/signed-webhooks.svg" alt="Signed Webhooks" />
+<img src="./assets/badges/keycloak.svg" alt="Keycloak" />
+<img src="./assets/badges/oidc-oauth2.svg" alt="OIDC / OAuth 2.0" />
+<img src="./assets/badges/rbac.svg" alt="RBAC" />
 
-**Tools & Testing:**<br>
+**Web applications & testing**<br>
+<img src="./assets/badges/react.svg" alt="React" />
+<img src="./assets/badges/next-js.svg" alt="Next.js" />
+<img src="./assets/badges/server-actions.svg" alt="Server Actions" />
+<img src="./assets/badges/tanstack.svg" alt="TanStack Query" />
+<img src="./assets/badges/zustand.svg" alt="Zustand" />
+<img src="./assets/badges/three-js.svg" alt="Three.js" />
+<img src="./assets/badges/vitest.svg" alt="Vitest" />
 <img src="./assets/badges/playwright.svg" alt="Playwright" />
-<img src="./assets/badges/puppeteer.svg" alt="Puppeteer" />
-<img src="./assets/badges/wireshark.svg" alt="Wireshark" />
+
+**DevOps & monitoring**<br>
+<img src="./assets/badges/linux.svg" alt="Linux" />
+<img src="./assets/badges/docker.svg" alt="Docker" />
+<img src="./assets/badges/github-actions.svg" alt="GitHub Actions" />
+<img src="./assets/badges/kubernetes.svg" alt="Kubernetes" />
+<img src="./assets/badges/terraform.svg" alt="Terraform" />
+<img src="./assets/badges/prometheus.svg" alt="Prometheus" />
+<img src="./assets/badges/grafana.svg" alt="Grafana" />
+<img src="./assets/badges/argo-cd.svg" alt="Argo CD" />
+
+**Local AI & retrieval**<br>
+<img src="./assets/badges/python.svg" alt="Python" />
 <img src="./assets/badges/ollama.svg" alt="Ollama" />
-<img src="./assets/badges/pnpm.svg" alt="pnpm" />
+<img src="./assets/badges/vllm.svg" alt="vLLM" />
+<img src="./assets/badges/whisper.svg" alt="Whisper" />
+<img src="./assets/badges/ffmpeg.svg" alt="FFmpeg" />
+<img src="./assets/badges/embeddings.svg" alt="Embeddings" />
+<img src="./assets/badges/vector-search.svg" alt="Vector Search" />
+<img src="./assets/badges/rag.svg" alt="RAG" />
+<img src="./assets/badges/mcp.svg" alt="MCP" />
 
-### 🔒 Platform & Security
-
-<p align="left">
-  <img src="./assets/badges/keycloak.svg" alt="Keycloak" />
-  <img src="./assets/badges/openid.svg" alt="OpenID" />
-  <img src="./assets/badges/json-web-tokens.svg" alt="JSON Web Tokens" />
-  <img src="./assets/badges/oidc-oauth2.svg" alt="OIDC/OAuth2" />
-  <img src="./assets/badges/rbac.svg" alt="RBAC" />
-  <img src="./assets/badges/cors-helmet.svg" alt="CORS & Helmet" />
-  <img src="./assets/badges/reverse-proxy.svg" alt="Reverse Proxy" />
-</p>
-
-### ⚙️ Hardware, Electronics & 3D Printing
-
-**Microcontrollers:**<br>
-<img src="./assets/badges/raspberry-pi.svg" alt="Raspberry Pi" />
+**Embedded systems**<br>
+<img src="./assets/badges/cpp.svg" alt="C++" />
+<img src="./assets/badges/embedded-linux.svg" alt="Embedded Linux" />
+<img src="./assets/badges/esp-idf.svg" alt="ESP-IDF" />
+<img src="./assets/badges/freertos.svg" alt="FreeRTOS" />
 <img src="./assets/badges/esp32.svg" alt="ESP32" />
+<img src="./assets/badges/uart-spi-i2c.svg" alt="UART / SPI / I²C" />
+<img src="./assets/badges/can-bus.svg" alt="CAN Bus" />
+<img src="./assets/badges/pwm.svg" alt="PWM" />
 
-**3D Printing:**<br>
-<img src="./assets/badges/orcaslicer.svg" alt="OrcaSlicer" />
-<img src="./assets/badges/ultimaker-cura.svg" alt="UltiMaker Cura" />
-<img src="./assets/badges/klipper.svg" alt="Klipper" />
-<img src="./assets/badges/marlin.svg" alt="Marlin" />
-<img src="./assets/badges/3d-printer-assembly.svg" alt="3D Printer Assembly" />
-<img src="./assets/badges/slicer-profile-tuning.svg" alt="Slicer Profile Tuning" />
-<img src="./assets/badges/printer-troubleshooting.svg" alt="Printer Troubleshooting" />
-
-**Embedded & Modding:**<br>
-<img src="./assets/badges/firmware-flashing.svg" alt="Firmware Flashing" />
-<img src="./assets/badges/eeprom-rom-dumping.svg" alt="EEPROM/ROM Dumping" />
-<img src="./assets/badges/uart-spi-i2c.svg" alt="UART/SPI/I2C" />
-<img src="./assets/badges/automotive-electronics.svg" alt="Automotive Electronics" />
-<img src="./assets/badges/hardware-modding.svg" alt="Hardware Modding" />
-<img src="./assets/badges/firmware-tuning.svg" alt="Firmware Tuning" />
-<img src="./assets/badges/embedded-diagnostics.svg" alt="Embedded Diagnostics" />
-<img src="./assets/badges/hardware-troubleshooting.svg" alt="Hardware Troubleshooting" />
+**[View my full tech stack →](./STACK.md)**
 
 ---
 
